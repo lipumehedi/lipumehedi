@@ -23,7 +23,7 @@ I'm currently strengthening my full stack development skills through a Full Stac
 | Backend | Django, Backend Development Fundamentals, REST API Fundamentals |
 | Frontend | HTML, CSS, JavaScript Fundamentals, Django Templates |
 | Database | PostgreSQL, SQL |
-| Development Tools | Git, GitHub, VS Code |
+| Development Tools | Git, GitHub, VS Code | PyCharm |
 | IT Support | Windows, PC Troubleshooting, Hardware Fundamentals, Networking Fundamentals |
 | AI | Generative AI Fundamentals |
 
