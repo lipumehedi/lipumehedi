@@ -25,46 +25,53 @@ I'm currently strengthening my full stack development skills through a Full Stac
 | Database | PostgreSQL, SQL |
 | Development Tools | Git, GitHub, VS Code, PyCharm |
 | IT Support | Windows, PC Troubleshooting, Hardware Fundamentals, Networking Fundamentals |
-| AI | Generative AI Fundamentals |
+| AI | Generative AI Fundamentals, Gemini API Integration |
 
 ## 🚀 Featured Projects
 
-### 1. YouTube Clone — Django Practice
+### 1. AutoStock — Automobile Parts Stock Management System
+A full stack inventory system for automobile parts, built from real factory experience. Products by brand and car model, stock IN/OUT movements with full history, low-stock alerts with notification bell, monthly IN/OUT chart, login with password reset, and an AI chatbot (Gemini API) that answers questions from live stock data.
+
+**Tech Stack:** Python, Django, PostgreSQL, HTML, CSS, JavaScript, Chart.js, Gemini API
+**Focus:** Complete web application — models, authentication, search/filter, dashboard, API integration
+**Repository:** [View AutoStock](https://github.com/lipumehedi/AutoStock)
+
+### 2. YouTube Clone — Django Practice
 A YouTube-style video platform built with Django, including a home feed and Shorts pages, recreating the real YouTube layout. The home page renders videos registered in the database as cards, using separate apps per feature (home, shorts, video — with Channel and VideoContent models).
 
 **Tech Stack:** Python, Django, PostgreSQL, HTML, CSS
 **Focus:** Full stack Django development — models, database migrations, templates, and page rendering
 **Repository:** [View YouTube Clone](https://github.com/lipumehedi/Youtube_Clone)
 
-### 2. Django Task Manager
+### 3. Django Task Manager
 A web application built with Python and Django to practice full stack web development and application architecture.
 
 **Tech Stack:** Python, Django, HTML, CSS
 **Focus:** Django application development and task management workflows
 **Repository:** [View Django Task Manager](https://github.com/lipumehedi/django-task-manager)
 
-### 3. Job Application Tracker
+### 4. Job Application Tracker
 A CLI tool I built while job hunting in Japan, to track my applications across Indeed, doda, LinkedIn, and Workport — add applications, update their status, and see simple statistics. Data is stored in JSON.
 
 **Tech Stack:** Python (argparse, dataclasses), JSON, unittest
 **Focus:** Clean CLI design, separating the data layer from the interface, unit testing
 **Repository:** [View Job Application Tracker](https://github.com/lipumehedi/job-application-tracker)
 
-### 4. Employee Management & Salary Management System
+### 5. Employee Management & Salary Management System
 A Python OOP-based application for managing employee information, attendance, and salary calculations based on working days.
 
 **Tech Stack:** Python, OOP, Git, GitHub
 **Focus:** Classes, objects, data management, and calculation logic
 **Repository:** [View Employee Management System](https://github.com/lipumehedi/Employee-Management-Salary-Management-System)
 
-### 5. Web Development — 30 Days Challenge
+### 6. Web Development — 30 Days Challenge
 A 30-day web development challenge featuring practical projects built with HTML, CSS, and JavaScript.
 
 **Tech Stack:** HTML, CSS, JavaScript
 **Focus:** Frontend fundamentals and interactive web pages
 **Repository:** [View Web Projects](https://github.com/lipumehedi/web-projects-30-days)
 
-### 6. Python Learning Journey
+### 7. Python Learning Journey
 My Python learning repository — fundamentals, OOP practice, programming exercises, and problem-solving, updated as I learn.
 
 **Tech Stack:** Python, OOP, Git, GitHub
@@ -90,6 +97,7 @@ My Python learning repository — fundamentals, OOP practice, programming exerci
 - **GitHub:** [github.com/lipumehedi](https://github.com/lipumehedi)
 - **LinkedIn:** [MD Mehedi Hasan](https://www.linkedin.com/in/md-mehedi-hasan-a76401107)
 - **Email:** [mehedilipu@gmail.com](mailto:mehedilipu@gmail.com)
+- **Portfolio:** [lipumehedi.github.io/mehedi-portfolio](https://lipumehedi.github.io/mehedi-portfolio)
 
 ## 🎯 My Goal
 
